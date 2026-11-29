@@ -1,7 +1,7 @@
 {
-  "name": "dowr",
+  "name": "@dowr/sdk",
   "version": "0.0.1",
-  "description": "Command-line tool for Dowr, the end-to-end AI documentation service. Early development release.",
+  "description": "TypeScript SDK and command-line tool for Dowr, the end-to-end AI documentation service. Early development release.",
   "keywords": [
     "documentation",
     "docs-as-code",
