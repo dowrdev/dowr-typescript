@@ -1,0 +1,48 @@
+{
+  "name": "dowr",
+  "version": "0.0.1",
+  "description": "Command-line tool for Dowr, the end-to-end AI documentation service. Early development release.",
+  "keywords": [
+    "documentation",
+    "docs-as-code",
+    "technical-writing",
+    "cli"
+  ],
+  "homepage": "https://dowr.dev",
+  "bugs": {
+    "url": "https://github.com/dowrdev/dowr-typescript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dowrdev/dowr-typescript.git"
+  },
+  "license": "MIT",
+  "author": "Dowr <contact@dowr.dev>",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "dowr": "bin/dowr.js"
+  },
+  "files": [
+    "bin/",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "types": "./index.d.ts"
+}
